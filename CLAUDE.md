@@ -4,7 +4,7 @@
 
 Fix Subsonic Bullshit is a UMM mod for Pathfinder: Wrath of the Righteous that fixes the inflated DC calculation on Carnivorous Crystal Subsonic Hum ability. Distributed via [Nexus Mods](https://www.nexusmods.com/pathfinderwrathoftherighteous/mods/949) and [GitHub](https://github.com/Gh05d/fix-subsonic-bullshit).
 
-Shared build/deploy/Nexus/release rules: → parent `wrath-mods/CLAUDE.md` (§Common Build Setup, §Steam Deck Deployment, §Nexus Mods, §Release Process).
+Shared build/deploy/Nexus/release rules: → parent `pathfinder-mods/CLAUDE.md` (§Common Build Setup, §Steam Deck Deployment, §Nexus Mods, §Release Process).
 
 ## Build
 
@@ -12,7 +12,7 @@ Shared build/deploy/Nexus/release rules: → parent `wrath-mods/CLAUDE.md` (§Co
 ~/.dotnet/dotnet build FixSubsonicBullshit/FixSubsonicBullshit.csproj -p:SolutionDir=$(pwd)/
 ```
 
-First-time setup (`GameInstall/` symlink + `GamePath.props` with `<WrathInstallDir>$(SolutionDir)GameInstall</WrathInstallDir>`, publicized `Assembly-CSharp*.dll`/`Owlcat*.dll`): → parent §Common Build Setup.
+First-time setup (`GameInstall/` symlink + `GamePath.props` with `<WrathInstallDir>$(SolutionDir)GameInstall</WrathInstallDir>`, publicized `Assembly-CSharp*.dll`/`Owlcat*.dll`): → parent §Common Build Setup + `pathfinder-mods/wrath/CLAUDE.md` §Build specifics.
 
 ## Deploy
 
